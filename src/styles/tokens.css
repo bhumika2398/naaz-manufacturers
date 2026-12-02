@@ -1,0 +1,42 @@
+/* Design tokens — cinematic black / white / orange. Tailwind v4 CSS-first theme. */
+@theme {
+  /* Only these colours exist — Tailwind's default palette is reset */
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+
+  --color-ink: #0B0E14; /* black: hero, dark sections, text on light (19.4:1 on white) */
+  --color-surface: #12161F; /* near-black panels */
+  --color-edge: #232938; /* hairlines on dark */
+  --color-snow: #F7F8FA; /* off-white section */
+  --color-line: #E6E8EE; /* hairlines on light */
+  --color-muted: #667085; /* muted text on light (AA 5.2:1 on white) */
+  --color-mist: #A7AEBD; /* muted text on dark (AA 7.7:1 on ink) */
+  --color-orange: #F26B1D; /* single accent: CTAs, eyebrows on dark, numerals, active states */
+  --color-orange-hover: #DB5A12;
+  --color-orange-text: #C2500A; /* orange for small text on light backgrounds (AA 5.2:1) */
+
+  --font-display: var(--font-geist), system-ui, sans-serif;
+  --font-sans: var(--font-geist), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Dark hero / CTA headlines: light weight, huge, tight */
+  --text-display: clamp(3rem, 7vw, 6.5rem);
+  --text-display--line-height: 1.02;
+  --text-display--letter-spacing: -0.035em;
+  /* Dark section headlines */
+  --text-h2d: clamp(2.25rem, 4.6vw, 3.75rem);
+  --text-h2d--line-height: 1.05;
+  --text-h2d--letter-spacing: -0.03em;
+  /* Light section headlines: bold, compact */
+  --text-h2: clamp(1.75rem, 3.2vw, 2.75rem);
+  --text-h2--line-height: 1.1;
+  --text-h2--letter-spacing: -0.02em;
+  --text-body: 1.0625rem;
+  --text-body--line-height: 1.6;
+
+  --radius-card: 14px;
+  --shadow-card: 0 1px 2px rgb(11 14 20 / 0.04), 0 14px 36px -18px rgb(11 14 20 / 0.18);
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
